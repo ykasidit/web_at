@@ -1,5 +1,7 @@
 # AT Command Tester online
 
+> **Archived (2026-11-26):** this tool is no longer developed or supported. It stays online as it is at https://www.clearevo.com/at/.
+
 Test GSM/LTE/NB-IoT modems and modules (SIMCOM, Quectel, u-blox and friends) from the
 browser over the Web Serial API.
 
